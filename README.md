@@ -3,7 +3,6 @@ In this repository you will learn the basics of **recommender systems** and how 
 
 
 ## The way to success:
-
 Please **work together as Pair Programmers** through all the notebooks
 in this particular order:
 
