@@ -1,5 +1,6 @@
 # Introduction to Recommender Systems
-In this repository you will learn the basics of **recommender systems** and how to build them using **content-based** and **collaborative filtering** techniques. 
+In this repository you will learn the basics of **recommender systems** and how to build them using **content-based** and **collaborative filtering** techniques using `Scikit-Surprise`, a Python library used especially for building and analyzing recommender systems that deal with [`explicit rating`](https://mirumee.com/blog/the-difference-between-implicit-and-explicit-data-for-business) data. 
+
 
 ## The way to success:
 
