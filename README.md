@@ -76,6 +76,9 @@ This happens because `scikit-surprise` requires C++ build tools to compile from 
 
 #### Solution:
 
+0. **Open Visual Studio 2022 Installer:**
+   - If not installed yet, see step 1 to download and install it first
+
 1. **Download Visual Studio Build Tools:**
    - Go to: https://visualstudio.microsoft.com/downloads/
    - Scroll down to **"All Downloads"**
